@@ -8,3 +8,4 @@
 - **Lesson 02:** [স্মার্ট অটো-ওয়াটারিং সিস্টেম (ESP + MOSFET)](02-ai-farm-helper-robot/lesson-02-smart-auto-watering-system-guide.md) | [অডিও স্ক্রিপ্ট](02-ai-farm-helper-robot/lesson-02-audio-script.txt)
 - **Lesson 03:** [সোলার-চালিত ESP আবহাওয়া ও বন্যা সতর্কতা স্টেশন](03-smart-energy-and-safety/lesson-03-solar-powered-esp-weather-and-flood-alert-station.md) | [অডিও স্ক্রিপ্ট](03-smart-energy-and-safety/lesson-03-audio-script.txt)
 - **Lesson 04:** [DIY ESP স্মার্ট বেঞ্চ পাওয়ার সাপ্লাই ও কারেন্ট মনিটর](04-mobile-and-electronics-lab/lesson-04-diy-esp-smart-bench-power-supply-and-multimeter-lab.md) | [অডিও স্ক্রিপ্ট](04-mobile-and-electronics-lab/lesson-04-audio-script.txt)
+- **Lesson 05:** [স্মার্ট অর্গানিক এগ্রিকালচার অ্যাসিস্ট্যান্ট (ESP + Solar + AI)](05-smart-organic-agriculture/lesson-05-ai-organic-farm-assistant-esp-solar-and-npk-ph.md) | [অডিও স্ক্রিপ্ট](05-smart-organic-agriculture/lesson-05-audio-script.txt)
