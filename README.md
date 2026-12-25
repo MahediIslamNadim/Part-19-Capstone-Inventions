@@ -1,8 +1,9 @@
-# Part 19: Capstone Inventions & Real-World Engineering (Zero to Mastery)
+# Part 19: Capstone Inventions (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে শেখা সব জ্ঞান (`Science`, `Electronics`, `ESP`, `AI`, `CAD`, `Ethics`) একত্র করে বাস্তব জীবনের উদ্ভাবন তৈরির ওপেন-সোর্স কারিকুলাম।
+আগের ১৮টি পার্টের সব জ্ঞান (`Electronics`, `ESP`, `MOSFET`, `Drones`, `AI`, `CAD`) একসাথে জুড়ে বাস্তব দুনিয়ার উপকারী প্রজেক্ট বানানোর ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
-- **Lesson 01:** [তোমার প্রথম মাস্টার প্রজেক্টের নীলনকশা — Smart Mini-Drone Blueprint](01-smart-mini-drone/lesson-01-your-first-master-project-blueprint.md) | [অডিও স্ক্রিপ্ট](01-smart-mini-drone/lesson-01-audio-script.txt)
-- **Lesson 02:** [তোমার প্রথম বাস্তব উদ্ভাবন — স্মার্ট অটো-ওয়াটারিং সিস্টেম (ESP + MOSFET + Soil Sensor)](02-ai-farm-helper-robot/lesson-02-smart-auto-watering-system-guide.md) | [অডিও স্ক্রিপ্ট](02-ai-farm-helper-robot/lesson-02-audio-script.txt)
+- **Lesson 01:** [Smart Mini-Drone Blueprint](01-smart-mini-drone/lesson-01-your-first-master-project-blueprint.md) | [অডিও স্ক্রিপ্ট](01-smart-mini-drone/lesson-01-audio-script.txt)
+- **Lesson 02:** [স্মার্ট অটো-ওয়াটারিং সিস্টেম (ESP + MOSFET)](02-ai-farm-helper-robot/lesson-02-smart-auto-watering-system-guide.md) | [অডিও স্ক্রিপ্ট](02-ai-farm-helper-robot/lesson-02-audio-script.txt)
+- **Lesson 03:** [সোলার-চালিত ESP আবহাওয়া ও বন্যা সতর্কতা স্টেশন](03-smart-energy-and-safety/lesson-03-solar-powered-esp-weather-and-flood-alert-station.md) | [অডিও স্ক্রিপ্ট](03-smart-energy-and-safety/lesson-03-audio-script.txt)
